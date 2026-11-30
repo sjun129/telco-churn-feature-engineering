@@ -1,0 +1,16 @@
+,LightGBM gain,|SHAP| mean,Permutation (ΔAUC)
+Contract,21332.114,0.8654,0.1062
+tenure,5629.3353,0.2718,0.0443
+OnlineSecurity,4717.564,0.2386,0.0076
+InternetService,3603.4439,0.2069,0.0089
+TechSupport,2367.1209,0.1684,0.0046
+PaymentMethod,1497.6996,0.1275,0.0034
+MonthlyCharges,2025.153,0.1223,0.0019
+PaperlessBilling,856.8758,0.0842,0.0024
+TotalCharges,1744.3879,0.0677,0.0027
+AvgMonthlyCharge,945.4854,0.0664,
+OnlineBackup,393.8477,0.0551,0.0003
+StreamingMovies,485.1884,0.0481,0.0017
+MultipleLines,452.8355,0.0478,0.0016
+StreamingTV,137.2203,0.0219,0.0001
+Dependents,155.1856,0.0181,0.0002

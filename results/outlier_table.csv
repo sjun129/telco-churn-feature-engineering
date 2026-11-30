@@ -1,0 +1,4 @@
+column,IQR_lower,IQR_upper,n_outliers,skew,min,max
+tenure,-60.0,124.0,0,0.24,0.0,72.0
+MonthlyCharges,-46.02,171.38,0,-0.221,18.25,118.75
+TotalCharges,-4688.48,8884.67,0,0.962,18.8,8684.8
